@@ -1,0 +1,612 @@
+/* ============================================
+   Payment Components Styles
+   ============================================ */
+
+/* Premium Plans Container */
+.premium-plans-container {
+    padding: 40px 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  }
+  
+  /* Hero Section */
+  .plans-hero {
+    text-align: center;
+    padding: 60px 20px;
+    margin-bottom: 40px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  }
+  
+  .hero-title {
+    font-size: 3rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 16px;
+  }
+  
+  .hero-subtitle {
+    color: #666;
+    font-weight: 400;
+    margin-bottom: 32px;
+  }
+  
+  /* Billing Toggle */
+  .billing-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 32px;
+  }
+  
+  .toggle-group {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .toggle-group .MuiToggleButton-root {
+    padding: 12px 24px;
+    border: none;
+    text-transform: none;
+    font-weight: 600;
+  }
+  
+  .toggle-group .MuiToggleButton-root.Mui-selected {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+  }
+  
+  /* Promo Section */
+  .promo-section {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    margin-bottom: 40px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  }
+  
+  .promo-input {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .special-offers {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    justify-content: flex-end;
+  }
+  
+  .student-discount-btn {
+    background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+    color: white;
+    padding: 8px 20px;
+    border-radius: 8px;
+    text-transform: none;
+    font-weight: 600;
+  }
+  
+  /* Plans Grid */
+  .plans-grid {
+    margin-bottom: 40px;
+  }
+  
+  /* Plan Card */
+  .plan-card {
+    position: relative;
+    height: 100%;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+    background: white;
+    overflow: visible;
+  }
+  
+  .plan-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  }
+  
+  .plan-card.popular {
+    transform: scale(1.05);
+    box-shadow: 0 15px 35px rgba(102, 126, 234, 0.2);
+  }
+  
+  .plan-card.current {
+    opacity: 0.7;
+  }
+  
+  .popular-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+    color: white;
+    padding: 6px 20px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    z-index: 1;
+    box-shadow: 0 4px 12px rgba(255, 107, 107, 0.3);
+  }
+  
+  .plan-badge {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+  }
+  
+  /* Plan Header */
+  .plan-header {
+    text-align: center;
+    padding: 24px 24px 0;
+  }
+  
+  .plan-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .plan-name {
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  
+  /* Plan Pricing */
+  .plan-pricing {
+    text-align: center;
+    padding: 24px;
+    position: relative;
+  }
+  
+  .original-price {
+    text-decoration: line-through;
+    color: #999;
+    font-size: 1rem;
+  }
+  
+  .price-display {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+    margin: 8px 0;
+  }
+  
+  .price {
+    font-weight: 800;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .savings-chip {
+    margin-top: 8px;
+  }
+  
+  .discount-badge {
+    position: absolute;
+    top: -10px;
+    right: 20px;
+    background: linear-gradient(135deg, #FF6B6B 0%, #FF8E53 100%);
+    color: white;
+    padding: 4px 12px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+  
+  /* Features List */
+  .features-list {
+    padding: 0 24px;
+  }
+  
+  .features-list .MuiListItem-root {
+    padding: 8px 0;
+  }
+  
+  .feature-icon {
+    min-width: 32px;
+  }
+  
+  .features-list .unavailable {
+    opacity: 0.5;
+    text-decoration: line-through;
+  }
+  
+  .see-all-features {
+    margin: 16px 24px 0;
+    text-transform: none;
+  }
+  
+  /* Comparison Section */
+  .comparison-section {
+    text-align: center;
+    margin: 40px 0;
+  }
+  
+  .comparison-table-container {
+    margin-top: 24px;
+    padding: 24px;
+    border-radius: 16px;
+    overflow-x: auto;
+  }
+  
+  .plan-header-cell {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+  }
+  
+  /* Trust Section */
+  .trust-section {
+    padding: 40px 20px;
+    background: white;
+    border-radius: 16px;
+    margin: 40px 0;
+  }
+  
+  .trust-badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    padding: 16px;
+    text-align: center;
+  }
+  
+  .trust-badge svg {
+    font-size: 32px;
+    color: #667eea;
+  }
+  
+  /* FAQ Section */
+  .faq-section {
+    background: white;
+    padding: 40px;
+    border-radius: 16px;
+    margin: 40px 0;
+  }
+  
+  .section-title {
+    text-align: center;
+    margin-bottom: 32px;
+    font-weight: 700;
+  }
+  
+  .faq-item {
+    margin-bottom: 16px;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+  
+  .faq-item:before {
+    display: none;
+  }
+  
+  /* ============================================
+     Payment Form Styles
+     ============================================ */
+  
+  .payment-form-container {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    max-width: 800px;
+    margin: 0 auto;
+  }
+  
+  .form-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+    padding-bottom: 16px;
+    border-bottom: 2px solid #f0f0f0;
+  }
+  
+  .security-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background: #f0f0f0;
+    border-radius: 20px;
+  }
+  
+  /* Billing Info Section */
+  .billing-info-section {
+    padding: 24px 0;
+  }
+  
+  /* Payment Method Section */
+  .payment-method-section {
+    padding: 24px 0;
+  }
+  
+  .payment-method-card {
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+  }
+  
+  .payment-method-card:hover {
+    border-color: #667eea;
+    transform: translateY(-2px);
+  }
+  
+  .payment-method-card.selected {
+    border-color: #667eea;
+    background: linear-gradient(135deg, #667eea08 0%, #764ba208 100%);
+  }
+  
+  .payment-method-label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .payment-details {
+    padding: 24px;
+    background: #f8f9fa;
+    border-radius: 12px;
+  }
+  
+  /* Stripe Card Element */
+  .stripe-card-element {
+    padding: 16px;
+    background: white;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    margin-top: 16px;
+  }
+  
+  .stripe-card-element .StripeElement {
+    padding: 12px;
+  }
+  
+  /* UPI Payment */
+  .upi-payment {
+    padding: 16px;
+  }
+  
+  .upi-apps {
+    text-align: center;
+  }
+  
+  .app-icons {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-top: 12px;
+  }
+  
+  .app-icons img {
+    width: 48px;
+    height: 48px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+  }
+  
+  .app-icons img:hover {
+    transform: scale(1.1);
+  }
+  
+  /* Review Section */
+  .review-section {
+    padding: 24px 0;
+  }
+  
+  .order-summary {
+    background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+    border-radius: 12px;
+    margin-bottom: 24px;
+  }
+  
+  .summary-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+  }
+  
+  .summary-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+  }
+  
+  .terms-section {
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: 8px;
+  }
+  
+  /* Step Actions */
+  .step-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+  }
+  
+  /* Payment Success */
+  .payment-success {
+    text-align: center;
+    padding: 60px 20px;
+  }
+  
+  .success-icon {
+    font-size: 80px;
+    color: #4CAF50;
+    margin-bottom: 24px;
+    animation: successPulse 1s ease;
+  }
+  
+  @keyframes successPulse {
+    0% {
+      transform: scale(0);
+      opacity: 0;
+    }
+    50% {
+      transform: scale(1.1);
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  /* Loading States */
+  .payment-loading {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+  }
+  
+  .payment-loading .MuiCircularProgress-root {
+    margin-bottom: 16px;
+  }
+  
+  /* Error States */
+  .payment-error {
+    padding: 20px;
+    background: #ffebee;
+    border-radius: 8px;
+    border-left: 4px solid #f44336;
+    margin: 16px 0;
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .hero-title {
+      font-size: 2rem;
+    }
+    
+    .plans-grid {
+      margin: 20px 0;
+    }
+    
+    .plan-card.popular {
+      transform: scale(1);
+    }
+    
+    .payment-form-container {
+      padding: 16px;
+    }
+    
+    .form-header {
+      flex-direction: column;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    
+    .special-offers {
+      flex-direction: column;
+      align-items: stretch;
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .premium-plans-container {
+      padding: 20px 0;
+    }
+    
+    .plans-hero {
+      padding: 40px 16px;
+    }
+    
+    .hero-title {
+      font-size: 1.5rem;
+    }
+    
+    .hero-subtitle {
+      font-size: 1rem;
+    }
+    
+    .billing-toggle {
+      flex-direction: column;
+    }
+    
+    .plan-card {
+      margin: 0 8px;
+    }
+    
+    .payment-method-card {
+      margin-bottom: 12px;
+    }
+    
+    .step-actions {
+      flex-direction: column;
+    }
+    
+    .step-actions button {
+      width: 100%;
+    }
+  }
+  
+  /* Dark Mode Support */
+  @media (prefers-color-scheme: dark) {
+    .premium-plans-container {
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+    }
+    
+    .plans-hero,
+    .promo-section,
+    .plan-card,
+    .trust-section,
+    .faq-section,
+    .payment-form-container {
+      background: #1e1e1e;
+      color: #e0e0e0;
+    }
+    
+    .plan-card:hover {
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+    }
+    
+    .payment-details,
+    .order-summary,
+    .terms-section {
+      background: #2a2a2a;
+    }
+    
+    .stripe-card-element {
+      background: #2a2a2a;
+      border-color: #444;
+    }
+  }
+  
+  /* Print Styles */
+  @media print {
+    .plans-hero,
+    .promo-section,
+    .comparison-section,
+    .trust-section,
+    .faq-section {
+      page-break-inside: avoid;
+    }
+    
+    .plan-card {
+      page-break-inside: avoid;
+      box-shadow: none;
+      border: 1px solid #ddd;
+    }
+  }

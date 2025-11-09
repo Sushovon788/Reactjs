@@ -1,0 +1,589 @@
+/* ============================================
+   Notification Center Styles
+   ============================================ */
+
+   .notification-center {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    max-height: 80vh;
+  }
+  
+  .notification-center.compact {
+    max-width: 400px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.12);
+  }
+  
+  .notification-center.full {
+    height: calc(100vh - 80px);
+    max-height: none;
+  }
+  
+  /* Header */
+  .notification-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 20px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+  }
+  
+  .header-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .back-btn {
+    color: white !important;
+  }
+  
+  .header-actions {
+    display: flex;
+    gap: 8px;
+  }
+  
+  .header-actions .MuiIconButton-root {
+    color: white;
+  }
+  
+  /* Tabs */
+  .notification-tabs {
+    background: white;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .notification-tabs .MuiTab-root {
+    min-height: 56px;
+    text-transform: none;
+    font-weight: 500;
+  }
+  
+  .notification-tabs .Mui-selected {
+    color: #667eea;
+  }
+  
+  .notification-tabs .MuiTabs-indicator {
+    background-color: #667eea;
+    height: 3px;
+  }
+  
+  /* Toolbar */
+  .notification-toolbar {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: #f8f9fa;
+    border-bottom: 1px solid #e0e0e0;
+    flex-wrap: wrap;
+  }
+  
+  .filter-select,
+  .sort-select {
+    min-width: 140px;
+  }
+  
+  .notification-toolbar .MuiButton-root {
+    text-transform: none;
+    font-weight: 500;
+  }
+  
+  /* Notifications List */
+  .notifications-list {
+    flex: 1;
+    overflow-y: auto;
+    background: white;
+  }
+  
+  .notifications-list::-webkit-scrollbar {
+    width: 8px;
+  }
+  
+  .notifications-list::-webkit-scrollbar-track {
+    background: #f1f1f1;
+  }
+  
+  .notifications-list::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+  }
+  
+  .notifications-list::-webkit-scrollbar-thumb:hover {
+    background: #555;
+  }
+  
+  /* Notification Item */
+  .notification-item {
+    padding: 12px 16px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    position: relative;
+  }
+  
+  .notification-item:hover {
+    background-color: #f8f9fa;
+  }
+  
+  .notification-item.unread {
+    background-color: #f0f4ff;
+  }
+  
+  .notification-item.unread:hover {
+    background-color: #e6eeff;
+  }
+  
+  .notification-item.unread::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 4px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  }
+  
+  .notification-badge {
+    position: relative;
+  }
+  
+  .notification-badge .MuiBadge-dot {
+    background-color: #667eea;
+    box-shadow: 0 0 0 2px white;
+  }
+  
+  .notification-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 4px;
+  }
+  
+  .notification-title {
+    font-weight: 600;
+    color: #1a1a1a;
+    line-height: 1.4;
+  }
+  
+  .notification-time {
+    color: #999;
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+  
+  .notification-message {
+    color: #666;
+    line-height: 1.5;
+    margin-top: 4px;
+  }
+  
+  .notification-tags {
+    display: flex;
+    gap: 6px;
+    margin-top: 8px;
+    flex-wrap: wrap;
+  }
+  
+  .notification-tag {
+    height: 20px;
+    font-size: 0.7rem;
+    background: rgba(102, 126, 234, 0.1);
+    color: #667eea;
+    border: 1px solid rgba(102, 126, 234, 0.2);
+  }
+  
+  /* Empty State */
+  .empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    text-align: center;
+  }
+  
+  .empty-state svg {
+    font-size: 64px;
+    margin-bottom: 16px;
+    opacity: 0.3;
+  }
+  
+  .empty-state h6 {
+    margin-bottom: 8px;
+    color: #666;
+  }
+  
+  /* Loading State */
+  .loading-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+  }
+  
+  /* Notification Toast */
+  .notification-toast {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 12px 16px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    min-width: 300px;
+    max-width: 400px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border-left: 4px solid #667eea;
+  }
+  
+  .notification-toast:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+  }
+  
+  .notification-toast.show {
+    animation: slideIn 0.3s ease;
+  }
+  
+  .notification-toast.hide {
+    animation: slideOut 0.3s ease;
+  }
+  
+  @keyframes slideIn {
+    from {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+    to {
+      transform: translateX(0);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes slideOut {
+    from {
+      transform: translateX(0);
+      opacity: 1;
+    }
+    to {
+      transform: translateX(100%);
+      opacity: 0;
+    }
+  }
+  
+  /* Settings Dialog */
+  .settings-section {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .settings-section .MuiFormControlLabel-root {
+    margin-left: 0;
+  }
+  
+  /* Notification Types */
+  .notification-type-video {
+    border-left-color: #2196F3;
+  }
+  
+  .notification-type-like {
+    border-left-color: #F44336;
+  }
+  
+  .notification-type-comment {
+    border-left-color: #4CAF50;
+  }
+  
+  .notification-type-follow {
+    border-left-color: #9C27B0;
+  }
+  
+  .notification-type-achievement {
+    border-left-color: #FF9800;
+  }
+  
+  .notification-type-course {
+    border-left-color: #3F51B5;
+  }
+  
+  .notification-type-quiz {
+    border-left-color: #00BCD4;
+  }
+  
+  /* Animations */
+  @keyframes pulse {
+    0% {
+      box-shadow: 0 0 0 0 rgba(102, 126, 234, 0.7);
+    }
+    70% {
+      box-shadow: 0 0 0 10px rgba(102, 126, 234, 0);
+    }
+    100% {
+      box-shadow: 0 0 0 0 rgba(102, 126, 234, 0);
+    }
+  }
+  
+  .notification-item.unread .notification-badge {
+    animation: pulse 2s infinite;
+  }
+  
+  /* Badge Animations */
+  .notification-badge-enter {
+    opacity: 0;
+    transform: scale(0.5);
+  }
+  
+  .notification-badge-enter-active {
+    opacity: 1;
+    transform: scale(1);
+    transition: all 0.3s ease;
+  }
+  
+  .notification-badge-exit {
+    opacity: 1;
+    transform: scale(1);
+  }
+  
+  .notification-badge-exit-active {
+    opacity: 0;
+    transform: scale(0.5);
+    transition: all 0.3s ease;
+  }
+  
+  /* Group Notifications */
+  .notification-group {
+    background: #f8f9fa;
+    padding: 8px 16px;
+    border-top: 1px solid #e0e0e0;
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .notification-group-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    padding: 8px 0;
+  }
+  
+  .notification-group-title {
+    font-weight: 600;
+    font-size: 0.875rem;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+  }
+  
+  .notification-group-count {
+    background: #667eea;
+    color: white;
+    padding: 2px 8px;
+    border-radius: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+  
+  /* Compact Mode Adjustments */
+  .notification-center.compact .notification-item {
+    padding: 10px 12px;
+  }
+  
+  .notification-center.compact .notification-title {
+    font-size: 0.875rem;
+  }
+  
+  .notification-center.compact .notification-message {
+    font-size: 0.8125rem;
+  }
+  
+  .notification-center.compact .MuiAvatar-root {
+    width: 36px;
+    height: 36px;
+  }
+  
+  /* Dark Mode Support */
+  @media (prefers-color-scheme: dark) {
+    .notification-center {
+      background: #1e1e1e;
+      color: #e0e0e0;
+    }
+    
+    .notification-tabs {
+      background: #2a2a2a;
+      border-bottom-color: #444;
+    }
+    
+    .notification-toolbar {
+      background: #2a2a2a;
+      border-bottom-color: #444;
+    }
+    
+    .notifications-list {
+      background: #1e1e1e;
+    }
+    
+    .notification-item:hover {
+      background-color: #2a2a2a;
+    }
+    
+    .notification-item.unread {
+      background-color: #1a2332;
+    }
+    
+    .notification-item.unread:hover {
+      background-color: #1f2a3d;
+    }
+    
+    .notification-title {
+      color: #e0e0e0;
+    }
+    
+    .notification-message {
+      color: #b0b0b0;
+    }
+    
+    .notification-toast {
+      background: #2a2a2a;
+      color: #e0e0e0;
+    }
+  }
+  
+  /* Responsive Design */
+  @media (max-width: 768px) {
+    .notification-center.full {
+      height: 100vh;
+      border-radius: 0;
+    }
+    
+    .notification-toolbar {
+      padding: 8px 12px;
+    }
+    
+    .filter-select,
+    .sort-select {
+      min-width: 100px;
+    }
+    
+    .notification-item {
+      padding: 10px 12px;
+    }
+    
+    .notification-toast {
+      min-width: 280px;
+      max-width: calc(100vw - 32px);
+    }
+  }
+  
+  @media (max-width: 600px) {
+    .notification-header {
+      padding: 12px 16px;
+    }
+    
+    .notification-toolbar {
+      flex-direction: column;
+      align-items: stretch;
+    }
+    
+    .notification-toolbar > * {
+      width: 100%;
+    }
+    
+    .notification-tabs .MuiTab-root {
+      min-width: auto;
+      padding: 12px 8px;
+      font-size: 0.875rem;
+    }
+  }
+  
+  /* Print Styles */
+  @media print {
+    .notification-header,
+    .notification-toolbar,
+    .notification-tabs {
+      display: none;
+    }
+    
+    .notification-center {
+      box-shadow: none;
+      max-height: none;
+    }
+    
+    .notification-item {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+  }
+  
+  /* Accessibility */
+  .notification-item:focus {
+    outline: 2px solid #667eea;
+    outline-offset: -2px;
+  }
+  
+  .notification-item:focus:not(:focus-visible) {
+    outline: none;
+  }
+  
+  /* Custom Scrollbar for Firefox */
+  .notifications-list {
+    scrollbar-width: thin;
+    scrollbar-color: #888 #f1f1f1;
+  }
+  
+  /* Notification Priority Indicators */
+  .notification-item.priority-high::before {
+    background: linear-gradient(135deg, #f44336 0%, #e91e63 100%);
+  }
+  
+  .notification-item.priority-medium::before {
+    background: linear-gradient(135deg, #ff9800 0%, #ffc107 100%);
+  }
+  
+  .notification-item.priority-low::before {
+    background: linear-gradient(135deg, #4caf50 0%, #8bc34a 100%);
+  }
+  
+  /* Action Buttons in Notifications */
+  .notification-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 8px;
+    border-top: 1px solid #e0e0e0;
+  }
+  
+  .notification-actions .MuiButton-root {
+    text-transform: none;
+    font-size: 0.8125rem;
+    padding: 4px 12px;
+  }
+  
+  /* Notification Images/Thumbnails */
+  .notification-thumbnail {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-left: 12px;
+  }
+  
+  /* Notification Progress */
+  .notification-progress {
+    margin-top: 8px;
+    height: 4px;
+    border-radius: 2px;
+    background: #e0e0e0;
+    overflow: hidden;
+  }
+  
+  .notification-progress-bar {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    transition: width 0.3s ease;
+  }
